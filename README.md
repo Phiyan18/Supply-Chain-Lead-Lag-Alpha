@@ -1,8 +1,8 @@
-# R4 · Supply-chain signals and equity returns
+# Supply-chain signals and equity returns
 
 **Do suppliers’ stock prices continue to react after a major customer reports earnings?**
 
-R4 combines SEC filings, earnings announcements and daily equity returns to test whether disclosed customer–supplier relationships predict subsequent returns. It also examines how much of the observed performance can be explained by holding customer stocks and adjusting market exposure.
+It combines SEC filings, earnings announcements and daily equity returns to test whether disclosed customer–supplier relationships predict subsequent returns. It also examines how much of the observed performance can be explained by holding customer stocks and adjusting market exposure.
 
 [Research paper (PDF)](outputs/paper/R4_integrated.pdf) · [Editable paper](outputs/paper/R4_integrated.docx) · [Architecture](#research-architecture) · [Results](#empirical-results) · [Reproduction](#reproduce-the-research)
 
