@@ -1,0 +1,4 @@
+supplier,customer,accepted_eastern,fiscal_end,revenue_fraction,relationship,source
+SWKS,AAPL,2024-11-15 16:37:43,2024-09-27,0.69,direct and through intermediaries,https://www.sec.gov/Archives/edgar/data/4127/000000412724000131/swks-20240927.htm
+AMKR,AAPL,2025-02-21 16:00:41,2024-12-31,0.308,direct sales,https://www.sec.gov/Archives/edgar/data/1047127/000104712725000030/amkr-20241231.htm
+AMKR,QCOM,2025-02-21 16:00:41,2024-12-31,0.102,direct sales,https://www.sec.gov/Archives/edgar/data/1047127/000104712725000030/amkr-20241231.htm

@@ -1,0 +1,3 @@
+buyer,supplier,buyer_period_end,supplier_period_end,buyer_release_date,response_session,supplier_release_date,supplier_release_time_local,supplier_zone,buyer_source,supplier_source
+NVDA,TSM,2025-07-27,2025-06-30,2025-08-27,2025-08-28,2025-07-17,,Asia/Taipei,https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2026/default.aspx,https://pr.tsmc.com/english/news/3249
+NVDA,MU,2025-07-27,2025-08-28,2025-08-27,2025-08-28,2025-09-23,16:01,America/New_York,https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2026/default.aspx,https://investors.micron.com/node/49371/pdf
