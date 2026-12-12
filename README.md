@@ -4,7 +4,7 @@
 
 It combines SEC filings, earnings announcements and daily equity returns to test whether disclosed customer–supplier relationships predict subsequent returns. It also examines how much of the observed performance can be explained by holding customer stocks and adjusting market exposure.
 
-[Research paper (PDF)](outputs/paper/R4_integrated.pdf) · [Editable paper](outputs/paper/R4_integrated.docx) · [Architecture](#research-architecture) · [Results](#empirical-results) · [Reproduction](#reproduce-the-research)
+[Research paper (PDF)](outputs/paper/R4_integrated.pdf) · [Architecture](#research-architecture) · [Results](#empirical-results) · [Reproduction](#reproduce-the-research)
 
 > **Main finding**  
 > The reviewed supplier portfolio earned a net Sharpe ratio of **0.036**. The broader supplier replay produced **0.015**. Both confidence intervals include zero. The highest Sharpe in the 21-portfolio comparison, **1.218**, came from an equal-weight customer portfolio that reduced exposure as market volatility rose. That rule uses no supplier links.
