@@ -4,7 +4,7 @@
 
 It combines SEC filings, earnings announcements and daily equity returns to test whether disclosed customer–supplier relationships predict subsequent returns. It also examines how much of the observed performance can be explained by holding customer stocks and adjusting market exposure.
 
-[Research paper (PDF)](outputs/paper/R4_integrated.pdf) · [Architecture](#research-architecture) · [Results](#empirical-results) · [Reproduction](#reproduce-the-research)
+[Research paper (PDF)](paper/R4_Final.pdf) · [Architecture](#research-architecture) · [Results](#empirical-results) · [Reproduction](#reproduce-the-research)
 
 > **Main finding**  
 > The reviewed supplier portfolio earned a net Sharpe ratio of **0.036**. The broader supplier replay produced **0.015**. Both confidence intervals include zero. The highest Sharpe in the 21-portfolio comparison, **1.218**, came from an equal-weight customer portfolio that reduced exposure as market volatility rose. That rule uses no supplier links.
@@ -55,9 +55,9 @@ The original reviewed baseline in the paper assumes execution at the decision cl
 | Reviewed baseline · six disclosed pairs | Apr 2019–Dec 2025 | 0.63% | 0.036 | −0.76 to 0.65 |
 | Archived replay · 47 supplier series | Feb 2015–Dec 2025 | 0.027% | 0.015 | −0.49 to 0.49 |
 
-In the broader replay, annualized gross return was **0.473%**. Trading and borrowing costs absorbed nearly all of it. The gross Sharpe permutation test yielded *p* = 0.204 across 200 customer-label shuffles. Choosing the signal half-life on the earlier half of the sample produced a later-half Sharpe of **−0.269**. [Performance](outputs/real_archive_replay/tables/performance.csv) · [Inference](outputs/real_archive_replay/tables/inference.csv)
+In the broader replay, annualized gross return was **0.473%**. Trading and borrowing costs absorbed nearly all of it. The gross Sharpe permutation test yielded *p* = 0.204 across 200 customer-label shuffles. Choosing the signal half-life on the earlier half of the sample produced a later-half Sharpe of **−0.269**. [Performance](results/performance.csv) · [Inference](results/inference.csv)
 
-The reviewed annual selector chose the same long-only supplier rule in 2023, 2024 and 2025. It earned 10.43% annualized after costs, with an estimated six-factor alpha of 3.56% (*p* = 0.548). The evidence for incremental returns from supplier selection remains weak. [Paper, sections 3–7](outputs/paper/R4_integrated.pdf)
+The reviewed annual selector chose the same long-only supplier rule in 2023, 2024 and 2025. It earned 10.43% annualized after costs, with an estimated six-factor alpha of 3.56% (*p* = 0.548). The evidence for incremental returns from supplier selection remains weak. [Paper, sections 3–7](paper/R4_Final.pdf)
 
 ### Customer portfolios and risk management
 
@@ -75,7 +75,7 @@ The comparison crosses seven portfolio rules with three exposure policies. Six r
 
 Customer portfolios reset weights on the first trading session of each week. The volatility rule scales daily exposure by 10% divided by trailing 21-session annualized market volatility, capped at one. The variance rule squares that multiplier. Uninvested cash earns zero.
 
-![Growth of one dollar in equal-weight and volatility-scaled customer portfolios after costs, 2015–2025](outputs/paper/wealth.png)
+![Growth of one dollar in equal-weight and volatility-scaled customer portfolios after costs, 2015–2025](paper/wealth.png)
 
 **Why did Sharpe rise while ending wealth fell?** Volatility scaling reduced annualized volatility from 17.31% to 9.74% and maximum drawdown from 31.6% to 11.7%. Annualized arithmetic return also fell, from 18.8% to 11.9%. The proportional reduction in risk was larger.
 
@@ -85,7 +85,7 @@ Customer portfolios reset weights on the first trading session of each week. The
 | Net Sharpe at 10 bps | 1.225 | 1.170 | 1.191 |
 | Excess-return Sharpe at 5 bps | 1.186 | 0.906 | 1.012 |
 
-Net Sharpe uses the daily net mean divided by its standard deviation, multiplied by √252. The excess-return measure first subtracts the daily risk-free rate. All 21 variants were evaluated on previously examined history. The later period measures retrospective stability. [Full comparison](outputs/sharpe_study/comparison.csv) · [Daily portfolio returns](outputs/sharpe_study/daily.csv)
+Net Sharpe uses the daily net mean divided by its standard deviation, multiplied by √252. The excess-return measure first subtracts the daily risk-free rate. All 21 variants were evaluated on previously examined history. The later period measures retrospective stability. [Full comparison](results/comparison.csv) · [Daily portfolio returns](results/daily.csv)
 
 ### Financing announcements
 
@@ -96,7 +96,7 @@ A separate case study models selling short at the first regular open after a fin
 | Proposed offering | 11 Jul 2023 | $7.82 | $7.93 | −1.51% |
 | Pricing announcement | 20 Feb 2024 | $11.65 | $12.03 | −3.36% |
 
-The mean was **−2.435% per trade**. Two selected disclosures from one issuer provide too little information to estimate an annualized strategy Sharpe. The pilot assumes short availability and omits locate fees, borrowing costs and market impact. [Release timestamps and sources](data/financing_pilot/events.csv) · [Trade ledger](outputs/financing_short_pilot/events.csv)
+The mean was **−2.435% per trade**. Two selected disclosures from one issuer provide too little information to estimate an annualized strategy Sharpe. The pilot assumes short availability and omits locate fees, borrowing costs and market impact. [Release timestamps and sources] . [Trade ledger](results/events.csv)
 
 ## Reproduce the research
 
@@ -201,4 +201,4 @@ Use timezone-qualified timestamps. Supply each issuer’s first public disclosur
 
 The paper’s reviewed network covers six pairs across 30 filings. The broader archive contains known issuer-matching errors. A fixed customer list introduces survivorship bias, and date-only earnings records limit the precision of announcement timing. The comparison across 21 variants also creates selection bias.
 
-A prospective test would freeze the portfolio rules, use historically eligible constituents, verify relationships against contemporaneous disclosures and evaluate performance on newly observed returns. The [original research proposal](R4.md), [correction history](BUGS_FIXED.md) and [frozen baseline](baseline_v1/reported_baseline.md) document how the specification evolved.
+A prospective test would freeze the portfolio rules, use historically eligible constituents, verify relationships against contemporaneous disclosures and evaluate performance on newly observed returns. 
