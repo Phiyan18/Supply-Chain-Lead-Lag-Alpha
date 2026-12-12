@@ -1,0 +1,11 @@
+,Value
+Sharpe (net),0.015411722145066283
+Sharpe 95% CI (stationary bootstrap),"[-0.49, 0.49]"
+Newey-West t-stat of mean return,0.05478038732418851
+Probabilistic Sharpe Ratio (SR>0),0.5202394904062525
+Deflated Sharpe prob. (30 trials),0.021593118649816723
+Sharpe hurdle after multiple testing,0.6293657255127205
+Min. track-record length (days),2871450.3033243995
+"Placebo p-value (gross Sharpe, shuffled customer labels)",0.20398009950248755
+Out-of-sample Sharpe (half-life chosen in-sample),-0.2692203756142899
+In-sample Sharpe,0.43495066520627557
